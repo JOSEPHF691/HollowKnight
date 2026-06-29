@@ -21,3 +21,17 @@ out/
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
+
+# Claude Code
+.claude/
+make_ppt.py
+
+# 游戏资源（版权原因不上传）
+hollow-knight-resource-main/
+*.wav
+*.mp3
+*.png
+*.PNG
+*.jpg
+*.jpeg
+*.bmp
