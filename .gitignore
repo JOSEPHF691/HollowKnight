@@ -1,0 +1,23 @@
+# VS CMake 构建输出
+build_vs/
+out/
+
+# VS 临时文件
+.vs/
+*.user
+*.VC.db
+*.VC.opendb
+
+# 编译产物
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exp
+
+# CMake 缓存
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
